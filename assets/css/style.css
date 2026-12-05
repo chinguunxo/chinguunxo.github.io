@@ -9,7 +9,7 @@
 	--lime-moss:       #7BA62A;
 	--floral-white:    #FFFBEF;
 
-	--bg:            #ECFDFF;
+	--bg:            var(--floral-white);
 	--bg-alt:        var(--floral-white);
 	--bg-card:       var(--floral-white);
 	--text:          #203229;
