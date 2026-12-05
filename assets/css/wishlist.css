@@ -5,18 +5,16 @@
    taped note card. Rendered by assets/ts/wishlist.ts.
 ─────────────────────────────────────────────────────── */
 .wishlist-page {
-	/* site palette (style.css): Cheery pink, Blue Chip, Poseidon, Dynamic Blue */
-	--wl-red:      var(--blue-chip);      /* main accent: titles, links */
-	--wl-red-deep: #004b80;
-	--wl-pink:     var(--cheery);
-	--wl-pink-deep:#d0687d;
-	--wl-teal:     var(--poseidon);
-	--wl-cream:    #f8f9f5;               /* notes & strips, a touch brighter than Extra White */
-	--wl-tag:      var(--extra-white);
-	--wl-ink:      #0f2d45;
-	--wl-ink-soft: #3d6670;
-	--wl-blue:     #78a9e2;               /* matches the gingham artwork */
-	--wl-blue-pale:#dbe9f5;
+	--wl-red:      #2D6260;
+	--wl-pink:     var(--petal-rouge);
+	--wl-pink-deep:var(--tangerine-dream);
+	--wl-teal:     #246537;
+	--wl-cream:    var(--floral-white);
+	--wl-tag:      var(--floral-white);
+	--wl-ink:      #203229;
+	--wl-ink-soft: #495E52;
+	--wl-blue:     var(--pearl-aqua);
+	--wl-blue-pale:color-mix(in srgb, var(--pearl-aqua) 28%, var(--floral-white));
 	--wl-display:  var(--font-display);
 	--wl-body:     var(--font-serif);
 	--wl-hand:     var(--font-serif);
@@ -24,7 +22,6 @@
 
 	--mx: 0;
 	--my: 0;
-	background: var(--wl-blue-pale);
 	color: var(--wl-ink);
 	overflow-x: clip;
 }
@@ -70,7 +67,7 @@
 	animation: bob 2.4s ease-in-out infinite;
 	text-decoration: none;
 }
-.wish-scroll-cue:hover { text-decoration: none; color: var(--wl-red-deep); }
+.wish-scroll-cue:hover { text-decoration: none; color: var(--wl-teal); }
 
 @keyframes bob {
 	0%, 100% { transform: translateY(0); }
@@ -104,8 +101,8 @@
 	font-family: var(--wl-body);
 	font-size: 0.9rem;
 	color: var(--wl-ink);
-	background: #fff;
-	border: 1.5px solid var(--dynamic-blue);
+	background: var(--wl-cream);
+	border: 1.5px solid var(--pearl-aqua);
 	border-radius: 999px;
 	padding: 0.3rem 0.9rem;
 	cursor: pointer;
@@ -151,7 +148,7 @@
 .wish-scroll-cue:focus-visible,
 .wish-link:focus-visible,
 .wish-outro-link:focus-visible {
-	outline: 3px solid var(--blue-chip);
+	outline: 3px solid var(--wl-red);
 	outline-offset: 3px;
 }
 
@@ -189,7 +186,7 @@
 }
 .wish[hidden] { display: none; }
 
-.wish--paper   { background-image: url("../images/wishlist/bg-paper.webp");        background-color: #f3f3f1; }
+.wish--paper   { background-image: url("../images/wishlist/bg-paper.webp");        background-color: var(--wl-cream); }
 .wish--gingham { background-image: url("../images/wishlist/bg-gingham-lace.webp"); background-color: var(--wl-blue); }
 
 .wish-inner {
@@ -219,14 +216,14 @@
 	position: absolute;
 	inset: 6%;
 	border-radius: 50%;
-	background: radial-gradient(circle, rgba(241, 147, 163, 0.75) 0%, rgba(241, 147, 163, 0.35) 38%, rgba(241, 147, 163, 0) 70%);
+	background: radial-gradient(circle, rgba(240, 125, 145, 0.75) 0%, rgba(240, 125, 145, 0.35) 38%, rgba(240, 125, 145, 0) 70%);
 	filter: blur(6px);
 	transform: scale(0.9);
 	opacity: 0.75;
 	transition: transform 0.7s var(--wl-ease), opacity 0.5s;
 }
 .wish--gingham .wish-glow {
-	background: radial-gradient(circle, rgba(248, 249, 245, 1) 0%, rgba(239, 240, 235, 0.75) 40%, rgba(239, 240, 235, 0) 70%);
+	background: radial-gradient(circle, rgba(255, 251, 239, 1) 0%, rgba(255, 251, 239, 0.75) 40%, rgba(255, 251, 239, 0) 70%);
 }
 
 .wish-product {
@@ -298,7 +295,7 @@
 	background-image: repeating-linear-gradient(
 		to bottom,
 		transparent 0 1.9rem,
-		rgba(25, 139, 202, 0.18) 1.9rem calc(1.9rem + 1px)
+		rgba(140, 200, 198, 0.18) 1.9rem calc(1.9rem + 1px)
 	);
 	background-position: 0 1.1rem;
 	transition: transform 0.6s var(--wl-ease), box-shadow 0.4s;
@@ -313,7 +310,7 @@
 	height: 28px;
 	translate: -50% 0;
 	rotate: -4deg;
-	background: rgba(241, 147, 163, 0.85);
+	background: rgba(240, 125, 145, 0.85);
 	/* zig-zag torn tape ends */
 	clip-path: polygon(0 10%, 4% 0, 8% 12%, 92% 0, 96% 12%, 100% 4%, 100% 90%, 96% 100%, 92% 88%, 8% 100%, 4% 88%, 0 96%);
 	transition: transform 0.5s var(--wl-ease);
@@ -357,8 +354,7 @@
 	font-size: 0.82rem;
 	padding: 0.15rem 0.65rem;
 	border-radius: 999px;
-	background: var(--wl-blue-pale);
-	color: var(--blue-chip);
+	color: var(--wl-red);
 }
 
 .wish-link {
@@ -380,7 +376,7 @@
 	font-size: 1.2rem;
 	font-weight: 700;
 	rotate: -14deg;
-	background: rgba(248, 249, 245, 0.85);
+	background: rgba(255, 251, 239, 0.85);
 	mix-blend-mode: multiply;
 }
 .wish--granted .wish-product { filter: drop-shadow(0 18px 18px rgba(40, 30, 20, 0.28)) saturate(0.75); }
