@@ -59,7 +59,7 @@
 html { scroll-behavior: smooth; font-size: 16px; }
 
 body {
-	background: var(--bg) url("../images/site-background.png") no-repeat center var(--header-h) / 100% auto;
+	background: var(--bg) url("../images/site-background.webp") no-repeat center var(--header-h) / 100% auto;
 	color: var(--text);
 	font-family: var(--font-sans);
 	font-weight: 400;
@@ -69,7 +69,7 @@ body {
 }
 
 [data-theme="dark"] body {
-	background-image: linear-gradient(#142720BF, #142720BF), url("../images/site-background.png");
+	background-image: linear-gradient(#142720BF, #142720BF), url("../images/site-background.webp");
 }
 
 ::selection { background: var(--pink); color: #203229; }
