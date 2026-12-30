@@ -2,7 +2,7 @@
 layout: post
 title: "My Experience Taking Visanne for 1.5 Years: Why I Stopped and Why I Went Back on It"
 subtitle: "Choosing Between Pain and Depression"
-date: 2026-05-25
+date: 2026-05
 tags: [adenomyosis, endometriosis]
 ---
 
